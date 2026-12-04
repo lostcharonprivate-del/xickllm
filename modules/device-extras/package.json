@@ -1,0 +1,9 @@
+{
+  "name": "device-extras",
+  "version": "1.0.0",
+  "description": "Thermal state and backup exclusion for on-device model files",
+  "main": "index.ts",
+  "license": "UNLICENSED",
+  "author": "App",
+  "homepage": "https://example.com/device-extras"
+}

@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local tool output, kept out of the repo
+move_out/
+graphify-out/
+.archify/
+.gradle/

@@ -1,0 +1,7 @@
+{
+  "appName": "XICKLLM",
+  "slug": "hybrid-llm-client",
+  "scheme": "hybridllm",
+  "iosBundleId": "com.example.hybridllm",
+  "androidPackage": "com.example.hybridllm"
+}
